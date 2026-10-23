@@ -10,6 +10,8 @@
 
 [![Website](https://img.shields.io/badge/Portfolio-E7DCC3?style=for-the-badge&logo=safari&logoColor=82510F)](https://www.jean-desauw.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-E7DCC3?style=for-the-badge&logo=linkedin&logoColor=82510F)](https://www.linkedin.com/in/jean-desauw/)
+[![X](https://img.shields.io/badge/X-E7DCC3?style=for-the-badge&logo=x&logoColor=82510F)](https://x.com/jeandescode)
+[![Substack](https://img.shields.io/badge/Substack-E7DCC3?style=for-the-badge&logo=substack&logoColor=82510F)](https://substack.com/@jeandesauw)
 [![Email](https://img.shields.io/badge/Email-E7DCC3?style=for-the-badge)](mailto:contact@jean-desauw.fr)
 
 > **Available now** for a long mission, full remote. Direct or through an agency. [See my services](https://www.jean-desauw.fr/services).
@@ -24,7 +26,9 @@ I bring the app itself: web, iOS and Android from one React Native codebase. And
 
 I built that setup on [Odisei Play](https://apps.apple.com/app/odisei-play/id6748117099), where I was the lead React Native engineer from 2024 to October 2026. We were two developers and a designer, on an iOS, Android and web app with more than 150 screens. The infrastructure is what held the pace.
 
-Before code, I was an audiovisual technician. I retrained through OpenClassrooms in 2021 and I have kept learning since. Freelance for five years. I write about the method on my [blog](https://www.jean-desauw.fr/blog).
+Before code, I spent five years as an audiovisual technician. I retrained through an OpenClassrooms bootcamp, spent one month in a Magento agency, then went freelance. That was about six years ago.
+
+Alongside client work, I now build my own products in public: GM Trainer and Arcanum Solo, two tabletop RPG apps, both MVPs in progress. I write about the method on my [blog](https://www.jean-desauw.fr/blog), and about the build on [X](https://x.com/jeandescode) and [Substack](https://substack.com/@jeandesauw).
 
 <img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-02.svg" width="100%" alt="" />
 
