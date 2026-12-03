@@ -125,7 +125,7 @@ I also work with the model itself in my own products: provider fallback, structu
 
 ## My year on GitHub
 
-[![@JeanDes-Code's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=JeanDes-Code&theme=1)](https://git-wrapped.com/profiles/JeanDes-Code)
+[![@JeanDes-Code's GitHub Wrapped 2026](./assets/github-wrapped-2026.png)](https://git-wrapped.com/profiles/JeanDes-Code)
 
 ### Let's build
 
