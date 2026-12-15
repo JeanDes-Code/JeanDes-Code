@@ -1,22 +1,18 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/banner-dark.jpg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/banner-light.jpg?v=3" />
-  <img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/banner-light.jpg?v=3" width="100%" alt="Jean Desauw. Web and mobile apps, AI engineering. Ship your app faster with AI, without losing control." />
-</picture>
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/banner.png" width="100%" alt="Jean Desauw. Web and mobile apps, built with AI agents." />
 </p>
 
 **I help small teams ship their app faster with AI, without losing quality or control.**
 
-[![Website](https://img.shields.io/badge/jean--desauw.fr-E7DCC3?style=for-the-badge&logo=safari&logoColor=A8461F)](https://www.jean-desauw.fr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E7DCC3?style=for-the-badge&logo=linkedin&logoColor=A8461F)](https://www.linkedin.com/in/jean-desauw/)
-[![X](https://img.shields.io/badge/X-E7DCC3?style=for-the-badge&logo=x&logoColor=A8461F)](https://x.com/jeandescode)
-[![Substack](https://img.shields.io/badge/Substack-E7DCC3?style=for-the-badge&logo=substack&logoColor=A8461F)](https://substack.com/@jeandesauw)
-[![Email](https://img.shields.io/badge/Email-E7DCC3?style=for-the-badge)](mailto:contact@jean-desauw.fr)
+[![Website](https://img.shields.io/badge/jean--desauw.fr-FFF1D2?style=for-the-badge&logo=safari&logoColor=11194B)](https://www.jean-desauw.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FFF1D2?style=for-the-badge&logo=linkedin&logoColor=11194B)](https://www.linkedin.com/in/jean-desauw/)
+[![X](https://img.shields.io/badge/X-FFF1D2?style=for-the-badge&logo=x&logoColor=11194B)](https://x.com/jeandescode)
+[![Substack](https://img.shields.io/badge/Substack-FFF1D2?style=for-the-badge&logo=substack&logoColor=11194B)](https://substack.com/@jeandesauw)
+[![Email](https://img.shields.io/badge/Email-FFF1D2?style=for-the-badge)](mailto:contact@jean-desauw.fr)
 
 > **Available for remote freelance work**, directly or through an agency. [See my services](https://www.jean-desauw.fr/services).
 
-<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-01.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-01.svg?v=2" width="100%" alt="" />
 
 ## About
 
@@ -28,15 +24,9 @@ I spent five years as an audiovisual technician, then retrained in a six-month b
 
 From 2024 to October 2026, I was the lead React Native engineer on [Odisei Play](https://apps.apple.com/app/odisei-play/id6748117099), for almost three years. Since February 2026, I’ve used coding agents to write the code. I review the changes and decide what ships.
 
-<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-02.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-02.svg?v=2" width="100%" alt="" />
 
 ## Case study: Odisei Play
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/proof-dark.jpg?v=1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/proof-light.jpg?v=1" />
-  <img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/proof-light.jpg?v=1" width="100%" alt="Odisei Play, 2024 to 2026. Almost 3 years as lead. 5 Expo SDK upgrades, 51 to 56. 66 rule files, 13 hooks. A release every 2 weeks." />
-</picture>
 
 <table>
 <tr>
@@ -64,28 +54,28 @@ Companion app for the Travel Sax, an electronic saxophone. Video courses, play-a
 
 **Shipped:** live on iOS, Android and web. 150+ screens. A release every two weeks. 5,677 of 14,778 commits in the repo (38%).
 
-[![Odisei Play](https://img.shields.io/badge/Odisei_Play-E7DCC3?style=for-the-badge&logo=safari&logoColor=A8461F)](https://odiseimusic.com/odisei-play/)
-[![App Store](https://img.shields.io/badge/App_Store-E7DCC3?style=for-the-badge&logo=apple&logoColor=A8461F)](https://apps.apple.com/app/odisei-play/id6748117099)
+[![Odisei Play](https://img.shields.io/badge/Odisei_Play-FFF1D2?style=for-the-badge&logo=safari&logoColor=11194B)](https://odiseimusic.com/odisei-play/)
+[![App Store](https://img.shields.io/badge/App_Store-FFF1D2?style=for-the-badge&logo=apple&logoColor=11194B)](https://apps.apple.com/app/odisei-play/id6748117099)
 
 </td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-03.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-03.svg?v=2" width="100%" alt="" />
 
 ## Stack
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/stack-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/stack-light.svg?v=2" />
-  <img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/stack-light.svg?v=2" width="100%" alt="React Native · Expo · TypeScript · Reanimated · BLE · Supabase · Next.js · Claude Code" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/stack-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/stack-light.svg?v=3" />
+  <img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/stack-light.svg?v=3" width="100%" alt="React Native · Expo · TypeScript · Reanimated · BLE · Supabase · Next.js · Claude Code" />
 </picture>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-04.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-04.svg?v=2" width="100%" alt="" />
 
 ## How we can work together
 
@@ -98,7 +88,7 @@ Companion app for the Travel Sax, an electronic saxophone. Video courses, play-a
 
 Details on [jean-desauw.fr/services](https://www.jean-desauw.fr/services).
 
-<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-05.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-05.svg?v=2" width="100%" alt="" />
 
 ## How I work with AI
 
@@ -108,20 +98,20 @@ Details on [jean-desauw.fr/services](https://www.jean-desauw.fr/services).
 
 I also work with the model itself in my own products: provider fallback, structured output, tool use, embeddings, evals with an LLM judge. I write about the method on my [blog](https://www.jean-desauw.fr/blog), and about the build on [X](https://x.com/jeandescode) and [Substack](https://substack.com/@jeandesauw).
 
-<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-06.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-06.svg?v=2" width="100%" alt="" />
 
 ## Open source
 
 - [sneq-narrative-system](https://github.com/JeanDes-Code/sneq-narrative-system): a narrative-state engine for AI-narrated games, published on npm as `sneq-engine`. I built it to track what had already happened in a tabletop campaign. TypeScript, SQLite, optional sqlite-vec.
 
-  [![npm version](https://img.shields.io/npm/v/sneq-engine?color=A8461F&labelColor=31291F)](https://www.npmjs.com/package/sneq-engine) [![npm downloads](https://img.shields.io/npm/d18m/sneq-engine?color=A8461F&labelColor=31291F)](https://www.npmjs.com/package/sneq-engine)
+  [![npm version](https://img.shields.io/npm/v/sneq-engine?color=FFF1D2&labelColor=11194B)](https://www.npmjs.com/package/sneq-engine) [![npm downloads](https://img.shields.io/npm/d18m/sneq-engine?color=FFF1D2&labelColor=11194B)](https://www.npmjs.com/package/sneq-engine)
 - A merged fix in [react-native-ble-manager](https://github.com/innoveit/react-native-ble-manager): [#1437](https://github.com/innoveit/react-native-ble-manager/pull/1437), "fix(android): forward the GATT status on remote disconnect". It came out of the Bluetooth MIDI work on Odisei Play.
 - Bug reports filed since 2024, including:
   - [expo/expo](https://github.com/expo/expo/issues/43692): `expo-screen-orientation` `lockAsync` ignored on iOS 16+ during navigation transitions. The same bug is open in [react-native-screens #3831](https://github.com/software-mansion/react-native-screens/issues/3831).
   - [Shopify/react-native-skia #3794](https://github.com/Shopify/react-native-skia/issues/3794): duplicate `WebGPUView` registration with react-native-wgpu. On the WebGPU side, [wcandillon/react-native-webgpu #323](https://github.com/wcandillon/react-native-webgpu/issues/323): the iOS build fails with Skia.
   - Five issues in [uni-stack/uniwind](https://github.com/uni-stack/uniwind/issues?q=author%3AJeanDes-Code) and one in [nativewind/nativewind #846](https://github.com/nativewind/nativewind/issues/846).
 
-<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-07.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/rule-07.svg?v=2" width="100%" alt="" />
 
 ## My year on GitHub
 
@@ -129,5 +119,5 @@ I also work with the model itself in my own products: provider fallback, structu
 
 ### Let's build
 
-[![Services](https://img.shields.io/badge/Services-E7DCC3?style=for-the-badge&logo=safari&logoColor=A8461F)](https://www.jean-desauw.fr/services)
-[![Contact me](https://img.shields.io/badge/Contact_me-A8461F?style=for-the-badge&logoColor=white)](https://www.jean-desauw.fr/contact)
+[![Services](https://img.shields.io/badge/Services-FFF1D2?style=for-the-badge&logo=safari&logoColor=11194B)](https://www.jean-desauw.fr/services)
+[![Contact me](https://img.shields.io/badge/Contact_me-11194B?style=for-the-badge&logoColor=white)](https://www.jean-desauw.fr/contact)
