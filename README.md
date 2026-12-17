@@ -52,7 +52,7 @@ Companion app for the Travel Sax, an electronic saxophone. Video courses, play-a
 - The move from REST to tRPC, so end-to-end types catch the mistakes an agent makes
 - Linear to GitHub Issues and Projects, Cursor to Claude Code
 
-**Shipped:** live on iOS, Android and web. 150+ screens. A release every two weeks. 5,677 of 14,778 commits in the repo (38%).
+**Shipped:** live on iOS, Android and web. 150+ screens. A release every two weeks. 57% of commits, Apr 2024 to Jan 2026.
 
 [![Odisei Play](https://img.shields.io/badge/Odisei_Play-FFF1D2?style=for-the-badge&logo=safari&logoColor=11194B)](https://odiseimusic.com/odisei-play/)
 [![App Store](https://img.shields.io/badge/App_Store-FFF1D2?style=for-the-badge&logo=apple&logoColor=11194B)](https://apps.apple.com/app/odisei-play/id6748117099)
