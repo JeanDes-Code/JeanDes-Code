@@ -81,10 +81,11 @@ Companion app for the Travel Sax, an electronic saxophone. Video courses, play-a
 
 | Offer | What you get |
 |-------|--------------|
-| **AI setup** | A repo your agents can read. Rules, hooks and a workflow adapted to your project. The specs, reviews and shipping decisions stay with your team |
-| **Expo SDK upgrade** | Your Expo app on the current SDK, at a fixed price set after a first free read |
-| **Your app, kept alive** | I take over a running JavaScript or TypeScript app: maintenance, security, updates, small features |
-| **On your team** | A lead React Native or AI engineer, full time or part time |
+| **AI agents that hold up in production** | A paid audit, 2 to 3 days. I test your agents on real cases and map what each one can read, change and send. You get a written plan: what to fix first, and which guards to add |
+| **A repo your agents can read** | Rules in one place, with skills and hooks written for your repo. Fixed price, from €2,000 |
+| **I take over your app, or join your team** | Maintenance every month, or a senior React Native developer on your team. You get a written summary each month |
+
+Also: Expo SDK upgrade, fixed price from €2,000 excl. VAT, set after a free first read of your code.
 
 Details on [jean-desauw.fr/services](https://www.jean-desauw.fr/services).
 
