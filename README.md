@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/JeanDes-Code/JeanDes-Code/master/assets/banner.png" width="100%" alt="Jean Desauw. Web and mobile apps, built with AI agents." />
 </p>
 
-**I help small teams ship their app faster with AI, without losing quality or control.**
+**AI-native engineer. I help small teams ship their app faster with AI agents, without losing quality or control.**
 
 [![Website](https://img.shields.io/badge/jean--desauw.fr-FFF1D2?style=for-the-badge&logo=safari&logoColor=11194B)](https://www.jean-desauw.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-FFF1D2?style=for-the-badge&logo=linkedin&logoColor=11194B)](https://www.linkedin.com/in/jean-desauw/)
